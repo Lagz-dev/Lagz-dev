@@ -1,6 +1,6 @@
 <div align="center">
 
-# Luiz
+# Luiz Guilherme
 
 **Estudante do Ensino Médio** · **Desenvolvedor em formação**
 
