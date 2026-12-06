@@ -39,7 +39,7 @@ Meu foco é avançar em desenvolvimento web, aplicações com Python, backend e 
 `Backend` · `APIs` · `MongoDB` · `Java` · `Spring Boot`  
 `Arquitetura backend` · `Testes automatizados` · `Segurança de aplicações` · `Integração de IA`
 
-## Projeto em destaque
+## Projetos em destaque
 
 <table>
   <tr>
@@ -49,6 +49,19 @@ Meu foco é avançar em desenvolvimento web, aplicações com Python, backend e 
       <strong>Tecnologias:</strong> HTML, CSS, JavaScript e Tailwind CSS.<br><br>
       <a href="https://noven-labs.vercel.app">↗ Ver site</a> &nbsp;·&nbsp;
       <a href="https://github.com/Lagz-dev/Noven-Labs">⌘ Ver código</a><br><br>
+      <sub>Projeto público em evolução. É uma página estática, com backend, banco de dados e integração ativa com IA.</sub>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>
+      <strong><a href="https://github.com/Lagz-dev/Noven-Labs">Portfólio</a></strong><br><br>
+      Landing page responsiva criada como projeto de estudo em desenvolvimento web, com navegação adaptada para dispositivos móveis, seções de apresentação e contato, animações e um formulário visual preparado para WhatsApp.<br><br>
+      <strong>Tecnologias:</strong> HTML, CSS e JavaScript.br><br>
+      <a href="[https://noven-labs.vercel.app](https://lagz-dev.github.io/portfolio/)">↗ Ver site</a> &nbsp;·&nbsp;
+      <a href="[https://github.com/Lagz-dev/Noven-Labs](https://github.com/Lagz-dev/portfolio)">⌘ Ver código</a><br><br>
       <sub>Projeto público em evolução. É uma página estática, sem backend, banco de dados ou integração ativa com IA.</sub>
     </td>
   </tr>
