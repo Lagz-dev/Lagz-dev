@@ -12,9 +12,7 @@ Aprendendo programação ao construir projetos — com foco em web, Python, back
 
 ## Sobre mim
 
-Estou construindo minha trajetória na programação por meio de projetos práticos e estudo contínuo. Gosto de planejar interfaces, transformar ideias em código, testar soluções e depurar problemas para entender como as coisas funcionam.
-
-Meu foco é avançar em desenvolvimento web, aplicações com Python, backend e APIs, bancos de dados e integração de inteligência artificial.
+Estou construindo minha trajetória na programação por meio de projetos práticos e estudo contínuo. Gosto de planejar interfaces, transformar ideias em código, testar soluções e depurar problemas. Meu foco é avançar em desenvolvimento web, aplicações com Python, backend e APIs, bancos de dados e integração de inteligência artificial.
 
 ## Tecnologias
 
@@ -45,11 +43,24 @@ Meu foco é avançar em desenvolvimento web, aplicações com Python, backend e 
   <tr>
     <td>
       <strong><a href="https://github.com/Lagz-dev/Noven-Labs">Noven-Labs</a></strong><br><br>
-      Landing page responsiva criada como projeto de estudo em desenvolvimento web, com navegação adaptada para dispositivos móveis, seções de apresentação e contato, animações e um formulário visual preparado para WhatsApp.<br><br>
+      Landing page responsiva criada como projeto de estudo em desenvolvimento web, com navegação adaptada para dispositivos móveis, seções de apresentação e contato, animações e formulário funcional.<br><br>
       <strong>Tecnologias:</strong> HTML, CSS, JavaScript e Tailwind CSS.<br><br>
       <a href="https://noven-labs.vercel.app">↗ Ver site</a> &nbsp;·&nbsp;
       <a href="https://github.com/Lagz-dev/Noven-Labs">⌘ Ver código</a><br><br>
-      <sub>Projeto público em evolução. É uma página estática, com backend, banco de dados e integração ativa com IA.</sub>
+      <sub>Projeto público em evolução. É uma página estática, sem backend ativo, banco de dados ou integração ativa com IA.</sub>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td>
+      <strong><a href="https://github.com/Lagz-dev/portfolio">Portfólio</a></strong><br><br>
+      Meu portfólio pessoal, desenvolvido para apresentar meus projetos, habilidades e trajetória como desenvolvedor em formação.<br><br>
+      <strong>Tecnologias:</strong> HTML, CSS e JavaScript.<br><br>
+      <a href="https://lagz-dev.github.io/portfolio/">↗ Ver site</a> &nbsp;·&nbsp;
+      <a href="https://github.com/Lagz-dev/portfolio">⌘ Ver código</a><br><br>
+      <sub>Projeto público em evolução. É uma página estática, sem backend, banco de dados ou integração ativa com IA.</sub>
     </td>
   </tr>
 </table>
