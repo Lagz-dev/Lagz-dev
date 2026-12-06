@@ -47,7 +47,7 @@ Estou construindo minha trajetória na programação por meio de projetos práti
       <strong>Tecnologias:</strong> HTML, CSS, JavaScript e Tailwind CSS.<br><br>
       <a href="https://noven-labs.vercel.app">↗ Ver site</a> &nbsp;·&nbsp;
       <a href="https://github.com/Lagz-dev/Noven-Labs">⌘ Ver código</a><br><br>
-      <sub>Projeto público em evolução. É uma página estática, sem backend ativo, banco de dados ou integração ativa com IA.</sub>
+      <sub>Projeto público em evolução. É uma página estática, com backend ativo, e integração ativa com IA.</sub>
     </td>
   </tr>
 </table>
@@ -60,7 +60,7 @@ Estou construindo minha trajetória na programação por meio de projetos práti
       <strong>Tecnologias:</strong> HTML, CSS e JavaScript.<br><br>
       <a href="https://lagz-dev.github.io/portfolio/">↗ Ver site</a> &nbsp;·&nbsp;
       <a href="https://github.com/Lagz-dev/portfolio">⌘ Ver código</a><br><br>
-      <sub>Projeto público em evolução. É uma página estática, sem backend, banco de dados ou integração ativa com IA.</sub>
+      <sub>Projeto público em evolução.</sub>
     </td>
   </tr>
 </table>
