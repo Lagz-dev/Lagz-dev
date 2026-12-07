@@ -2,10 +2,9 @@
 
 # Luiz Guilherme
 
-**Estudante do Ensino Médio** · **Desenvolvedor em formação** . **Cursando para ser um Dev. Fullstack**
+**Estudante do Ensino Médio** · **Desenvolvedor Full Stack em formação**
 
-Aprendendo programação ao construir projetos — com foco em web, backend, APIs, banco de dados e IA.
-Atualmente estou concluindo um curso para virar um programador Fullstack, do básico ao avançado. Com foco em Javascript, Typescript, React, Git & GitHub, NodeJS, BDD em SQL e introduçao ao mundo de DevOps e devidos Frameworks.
+Estou concluindo uma formação Full Stack do básico ao avançado e aprendendo por meio de estudos e projetos práticos. Meu foco está em **JavaScript, TypeScript, React, Git e GitHub, Node.js, bancos de dados e SQL**, além de uma introdução ao universo **DevOps** e às ferramentas e frameworks do desenvolvimento Full Stack.
 
 </div>
 
@@ -13,29 +12,31 @@ Atualmente estou concluindo um curso para virar um programador Fullstack, do bá
 
 ## Sobre mim
 
-Estou construindo minha trajetória na programação por meio de projetos práticos e estudo contínuo. Atualmente estou concluindo um curso para virar um programador Fullstack, do básico ao avançado. Com foco em Javascript, Typescript, React, Git & GitHub, NodeJS, BDD em SQL, introduçao ao mundo de DevOps e devidos Frameworks. Gosto de planejar interfaces, transformar ideias em código, testar soluções e depurar problemas. Meu foco é avançar em desenvolvimento web, aplicações com backend, APIs, bancos de dados e integração de inteligência artificial.
+Estou construindo minha trajetória em desenvolvimento com estudo contínuo e prática. Nesta etapa, estou aprofundando os fundamentos de desenvolvimento web e avançando por diferentes partes da formação Full Stack — do frontend ao backend, passando por APIs, bancos de dados e conceitos introdutórios de DevOps.
 
-## Tecnologias
+Gosto de transformar ideias em projetos, explorar documentação e entender como as soluções funcionam. Estou em formação e procuro apresentar meu aprendizado com honestidade, sem confundir estudo com domínio.
 
-### Conhecimentos básicos que estou aprofundando
+## Tecnologias e estudos
+
+As tecnologias abaixo fazem parte da minha formação e dos assuntos que estou aprofundando:
 
 **Frontend**  
-<img alt="HTML5" src="https://img.shields.io/badge/HTML5-7c3aed?style=flat-square&logo=html5&logoColor=white"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-7c3aed?style=flat-square&logo=css3&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-7c3aed?style=flat-square&logo=javascript&logoColor=white">
+<img alt="HTML5" src="https://img.shields.io/badge/HTML5-7c3aed?style=flat-square&logo=html5&logoColor=white"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3-7c3aed?style=flat-square&logo=css3&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-7c3aed?style=flat-square&logo=javascript&logoColor=white"> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-7c3aed?style=flat-square&logo=typescript&logoColor=white"> <img alt="React" src="https://img.shields.io/badge/React-7c3aed?style=flat-square&logo=react&logoColor=white">
 
-**Backend**  
-<img alt="Python" src="https://img.shields.io/badge/Python-7c3aed?style=flat-square&logo=python&logoColor=white"> <img alt="Flask" src="https://img.shields.io/badge/Flask-7c3aed?style=flat-square&logo=flask&logoColor=white">
+**Backend e desenvolvimento Full Stack**  
+<img alt="Node.js" src="https://img.shields.io/badge/Node.js-7c3aed?style=flat-square&logo=node.js&logoColor=white"> <img alt="APIs" src="https://img.shields.io/badge/APIs-7c3aed?style=flat-square"> <img alt="Frameworks Full Stack" src="https://img.shields.io/badge/Frameworks%20Full%20Stack-7c3aed?style=flat-square">
 
 **Banco de dados**  
 <img alt="SQL" src="https://img.shields.io/badge/SQL-7c3aed?style=flat-square"> <img alt="SQLite" src="https://img.shields.io/badge/SQLite-7c3aed?style=flat-square&logo=sqlite&logoColor=white">
 
-**Ferramentas**  
-<img alt="Git" src="https://img.shields.io/badge/Git-7c3aed?style=flat-square&logo=git&logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-7c3aed?style=flat-square&logo=github&logoColor=white">
+**Versionamento e DevOps**  
+<img alt="Git" src="https://img.shields.io/badge/Git-7c3aed?style=flat-square&logo=git&logoColor=white"> <img alt="GitHub" src="https://img.shields.io/badge/GitHub-7c3aed?style=flat-square&logo=github&logoColor=white"> <img alt="DevOps — introdução" src="https://img.shields.io/badge/DevOps-Introdu%C3%A7%C3%A3o-7c3aed?style=flat-square">
 
-### Passos futuros
+### Tópicos para explorar
 
-> Os tópicos abaixo fazem parte dos meus estudos — não são uma afirmação de domínio.
+> Estes assuntos fazem parte dos meus próximos passos de estudo; não representam domínio atual.
 
-`Backend` · `APIs` · `MongoDB` · `Java` · `Spring Boot`  
+`APIs` · `MongoDB` · `Java` · `Spring Boot`  
 `Arquitetura backend` · `Testes automatizados` · `Segurança de aplicações` · `Integração de IA`
 
 ## Projetos em destaque
@@ -45,10 +46,10 @@ Estou construindo minha trajetória na programação por meio de projetos práti
     <td>
       <strong><a href="https://github.com/Lagz-dev/Noven-Labs">Noven-Labs</a></strong><br><br>
       Landing page responsiva criada como projeto de estudo em desenvolvimento web, com navegação adaptada para dispositivos móveis, seções de apresentação e contato, animações e formulário funcional.<br><br>
-      <strong>Tecnologias:</strong> HTML, CSS, JavaScript e Tailwind CSS, Python entro outras.<br><br>
+      <strong>Tecnologias:</strong> HTML, CSS, JavaScript, Tailwind CSS, Python, entre outras.<br><br>
       <a href="https://noven-labs.vercel.app">↗ Ver site</a> &nbsp;·&nbsp;
       <a href="https://github.com/Lagz-dev/Noven-Labs">⌘ Ver código</a><br><br>
-      <sub>Projeto público em evolução. É uma página estática, com backend ativo, e integração ativa com IA.</sub>
+      <sub>Projeto público em evolução. É uma página estática, com backend ativo e integração ativa com IA.</sub>
     </td>
   </tr>
 </table>
@@ -74,10 +75,10 @@ Estou construindo minha trajetória na programação por meio de projetos práti
 - **Experimento:** comparo soluções antes de escolher uma abordagem.
 - **Uso IA como apoio:** para estudar e desenvolver, mantendo o foco em entender o que estou fazendo.
 
-## Próximos passos
+## Minha jornada Full Stack
 
 <div align="center">
 
-**Web** → **Backend** → **APIs** → **Bancos de dados** → **Arquitetura** → **Integração de IA**
+**Fundamentos Web** → **Frontend** → **Backend e APIs** → **Bancos de dados** → **DevOps** → **Arquitetura e integração**
 
 </div>
