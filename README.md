@@ -4,11 +4,9 @@
 
 **Estudante do Ensino Médio** · **Desenvolvedor Full Stack em formação**
 
-Tenho interesse por tecnologia, programação e desenvolvimento de soluções digitais. Estou construindo minha formação Full Stack com curiosidade, prática e vontade de aprender.
+Sou curioso por natureza e gosto de explorar tecnologia, experimentar ideias e aprender construindo projetos. Estou me formando em desenvolvimento Full Stack, sempre buscando entender melhor como as coisas funcionam.
 
-### Conheça meu trabalho
-
-<a href="https://lagz-dev.github.io/portfolio/"><img alt="Visite meu portfólio" src="https://img.shields.io/badge/Visite%20meu%20portf%C3%B3lio-7c3aed?style=for-the-badge&logo=github&logoColor=white"></a>
+[**Conheça meu trabalho →**](https://lagz-dev.github.io/portfolio/)
 
 </div>
 
@@ -16,11 +14,12 @@ Tenho interesse por tecnologia, programação e desenvolvimento de soluções di
 
 ## Minha formação
 
-**Fundamentos** · HTML · CSS · conhecimentos iniciais de JavaScript  
-**Em aprendizado** · JavaScript · TypeScript · React · Git e GitHub · Node.js · SQL · DevOps · frameworks Full Stack
+**Fundamentos**  
+HTML · CSS · conhecimentos iniciais de JavaScript
+
+**Em aprendizado**  
+JavaScript · TypeScript · React · Git e GitHub · Node.js · SQL · DevOps · frameworks Full Stack
 
 ---
 
-Meus projetos e informações sobre minha trajetória estão no [portfólio oficial](https://lagz-dev.github.io/portfolio/). Você também pode conhecer o [código do portfólio](https://github.com/Lagz-dev/portfolio) e o projeto [Noven-Labs](https://github.com/Lagz-dev/Noven-Labs).
-
-</div>
+**Mais:** [código do portfólio](https://github.com/Lagz-dev/portfolio) · [Noven-Labs](https://github.com/Lagz-dev/Noven-Labs)
